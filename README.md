@@ -28,11 +28,11 @@ Không giới hạn số lượt đoán, chơi lại bao nhiêu lần tùy ý.
 ## Giao diện
 | Menu chọn chế độ | Đang chơi |
 |---|---|
-| ![menu](anh/menu.png) | ![dang choi](anh/dang_choi.png) |
+| ![menu](menu.png) | ![dang choi](dang_choi.png) |
 
 | Thắng | Lịch sử | Xếp hạng |
 |---|---|---|
-| ![thang](anh/thang.png) | ![lich su](anh/lich_su.png) | ![xep hang](anh/xep_hang.png) |
+| ![thang](thang.png) | ![lich su](lich_su.png) | ![xep hang](xep_hang.png) |
 
 ## Cách chạy
 Yêu cầu: Python 3.8 trở lên (Tkinter và sqlite3 đã có sẵn trong bản Python cài từ python.org).
